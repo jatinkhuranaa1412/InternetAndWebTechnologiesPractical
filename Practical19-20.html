@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Portal</title>
+</head>
+<body bgcolor="#FFF8E7">
+    <center>
+        <b><font color="#8A4B08" size="12">College Student Portal</font></b>
+        <h3>Your Gateway to Academic Information</h3>
+        <hr color="#8A4B08" size="3">
+        <nav>
+            <a href="#profile">Student Profile</a> &nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#courses">Courses</a> &nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#contact">Contact</a>
+        </nav>
+    </center>
+    <hr color="#8A4B08" size="3">
+    <ul>
+        <h2 id="profile"><li><font color="#8A4B08">Student Profile</font></li></h2>
+        <table border="3" cellpadding="10" cellspacing="6" bordercolor="#8A4B08" bgcolor="#FFF0C9">
+            <tr bgcolor="#F4D59A">
+                <th>Particular</th>
+                <th>Student Name</th>
+                <th>Course</th>
+                <th>Semester</th>
+                <th>Academic Year</th>
+                <th>Department</th>
+            </tr>
+            <tr>
+                <th>Student Details</th>
+                <td>Rahul Sharma</td>
+                <td>B.E. Computer Science Engineering</td>
+                <td>First Semester</td>
+                <td>2026-2027</td>
+                <td>Computer Science and Engineering</td>
+            </tr>
+        </table>
+        <hr color="#D5B47B">
+        <section>
+        <h2 id="courses"><li><font color="#8A4B08">Course Information</font></li></h2>
+        <ol>
+            <li>Structured Programming Concepts</li>
+            <li>Linear Algebra Mathematics</li>
+            <li>Internet and Web Technologies</li>
+            <li>Fundamentals of Computer Science</li>
+        </ol>
+        </section>
+        <hr color="#D5B47B">
+        <h2 id="contact"><li><font color="#8A4B08">Contact the College Office</font></li></h2>
+        <form action="#" method="post">
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" name="name" required>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="phone">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label for="query">Type of Query:</label>
+            <select id="query" name="query" required>
+                <option value="">Select a query</option>
+                <option>Course Information</option>
+                <option>Examination</option>
+                <option>Admission</option>
+                <option>Other</option>
+            </select>
+            <br><br>
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="85" required></textarea>
+            <br><br>
+            <input type="submit" value="Submit Query">
+            &nbsp;&nbsp;
+            <input type="reset" value="Clear Form">
+        </form>
+    </ul>
+    <hr color="#8A4B08" size="3">
+    <footer>
+        <center>
+            <b>COLLEGE STUDENT PORTAL<br>
+            Chitkara University, Punjab, India<br>
+            ALL RIGHTS RESERVED</b>
+        </center>
+    </footer>
+</body>
+</html>

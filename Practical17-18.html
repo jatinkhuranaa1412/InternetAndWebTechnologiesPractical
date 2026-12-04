@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Portal</title>
+</head>
+<body>
+    <center>
+        <h1>COLLEGE STUDENT PORTAL</h1>
+        <h3>Welcome to the Student Information Portal</h3>
+    </center>
+    <hr>
+    <center>
+        <a href="#profile">Student Profile</a> |
+        <a href="#enquiry">Enquiry Form</a> |
+        <a href="#contact">Contact</a>
+    </center>
+    <hr>
+    <h2 id="profile">Student Profile</h2>
+    <table border="1" width="100%">
+        <tr>
+            <th>Information</th>
+            <th>Details</th>
+        </tr>
+        <tr>
+            <td>Student Name</td>
+            <td>Rahul Sharma</td>
+        </tr>
+        <tr>
+            <td>Course</td>
+            <td>Bachelor of Engineering</td>
+        </tr>
+        <tr>
+            <td>Branch</td>
+            <td>Computer Science and Engineering</td>
+        </tr>
+        <tr>
+            <td>Semester</td>
+            <td>First Semester</td>
+        </tr>
+        <tr>
+            <td>Academic Year</td>
+            <td>2026-2027</td>
+        </tr>
+        <tr>
+            <td>Student Status</td>
+            <td>Active</td>
+        </tr>
+    </table>
+    <hr>
+    <h2 id="courses">Course Information</h2>
+    <ol>
+        <li>Programming in C</li>
+        <li>Engineering Mathematics</li>
+        <li>Internet and Web Technologies</li>
+        <li>Computer Fundamentals</li>
+    </ol>
+    <hr>
+    <h2 id="enquiry">Student Enquiry Form</h2>
+    <p>
+        Students can use this form to send an academic enquiry
+        to the college office.
+    </p>
+    <form>
+            <label for="studentname">Student Name:</label><br>
+            <input type="text" id="studentname" name="studentname"
+                   size="35" required> 
+            <label for="rollnumber">Roll Number:</label><br>
+            <input type="text" id="rollnumber" name="rollnumber"
+                   size="35">
+            <label for="department">Select Department:</label><br>
+            <select id="department" name="department">
+                <option value="">Select Department</option>
+                <option value="cse">Computer Science and Engineering</option>
+                <option value="mechanical">Mechanical Engineering</option>
+                <option value="electrical">Electrical Engineering</option>
+                <option value="civil">Civil Engineering</option>
+            </select>
+            <label for="message">Write Your Message:</label><br>
+            <textarea id="message" name="message"
+                      rows="3" cols="80" required></textarea>
+            <input type="submit" value="Submit Enquiry">
+            <input type="reset" value="Clear Form">
+    </form>
+    <hr>
+    <footer>
+        <center>Copyright 2026-2027. All Rights Reserved.</center>
+    </footer>
+</body>
+</html>

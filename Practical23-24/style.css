@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: #eaf0f7;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+.profile {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+}
+#main-title {
+    color: #173f70;
+    text-align: center;
+}
+.profile img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    margin: 15px auto;
+    border-radius: 50%;
+}
+.student-name {
+    text-align: center;
+    color: #a04400;
+}
+.course {
+    text-align: center;
+    font-weight: bold;
+}
+section {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #f5f8fc;
+    border-left: 4px solid #286090;
+}
+section h3 {
+    color: #173f70;
+}
+/* Combined selector */
+.profile section p.detail {
+    margin: 7px 0;
+}
+/* Attribute selector */
+a[href] {
+    color: darkblue;
+}
+/* This rule is more specific than the general paragraph rule */
+.profile p {
+    color: #444444;
+}
