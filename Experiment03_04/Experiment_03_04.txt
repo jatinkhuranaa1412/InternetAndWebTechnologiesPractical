@@ -1,0 +1,45 @@
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Concept Used:
+
+1) HTML5: HTML is the standard markup language used to structure webpage content.
+2) Document Structure: <!DOCTYPE html>, <html>, <head>, and <body> form the basic structure of an HTML document.
+3) Headings and Paragraphs: Heading tags define titles, while <p> defines paragraphs.
+4) Text Formatting: Tags such as <b>, <strong>, <i>, and <u> format or emphasize text.
+5) Comments: <!-- comment --> adds notes to the source code that are not displayed on the webpage.
+6) Hyperlinks: The <a> tag connects one webpage or resource to another.
+
+Application: A personal profile webpage can introduce a student, display basic information, and provide links to useful websites.
+
+Implementation:
+
+Step 1: Open Visual Studio Code and create a file named profile.html.
+Step 2: Write the following HTML code.
+Step 3: Save the file and open it in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Profile</title>
+</head>
+<body>
+    <!-- Personal profile webpage -->
+    <h1>My Personal Profile</h1>
+    <h2>About Me</h2>
+    <p>Hello! I am a student interested in technology and learning.</p>
+    <p><b>Name:</b> Jatin Khurana</p>
+    <p><i>Course:</i> Computer Science Engineering</p>
+    <p><u>My Interests</u> include coding and web development.</p>
+    <a href="https://www.chitkara.edu.in/">Visit Chitkara University</a>
+</body>
+</html>
+
+Execution:
+Step 1: Save the code as profile.html.
+Step 2: Locate the file and open it in a web browser.
+Step 3: Verify the headings, paragraphs, formatted text, comment, and hyperlink.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

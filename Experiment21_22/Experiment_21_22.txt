@@ -1,0 +1,61 @@
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Concept Used:
+
+1) CSS: Cascading Style Sheets control the appearance and layout of HTML elements.
+2) Inline CSS: CSS written inside the style attribute of an HTML element.
+3) Internal CSS: CSS written inside a <style> element in the HTML document's head.
+4) External CSS: CSS written in a separate .css file and connected using <link>.
+5) Selectors: Element, class, and ID selectors target HTML elements.
+6) Colors and Units: CSS supports named colors, hexadecimal colors, pixels, percentages, and other units.
+7) Typography: Properties such as font-family, font-size, and font-weight control text appearance.
+
+Application: CSS improves webpage readability and presentation by controlling colors, spacing, fonts, and text styles.
+
+Implementation:
+
+Step 1: Create index.html and style.css.
+Step 2: Add inline and internal CSS in index.html.
+Step 3: Add external CSS in style.css.
+Step 4: Open the HTML file in a browser.
+
+Sample Code - index.html:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Demonstration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h2 { color: darkblue; text-align: center; }
+        .intro { font-size: 18px; }
+    </style>
+</head>
+<body>
+    <h1 style="color: darkred;">Welcome to CSS</h1>
+    <h2>My Webpage</h2>
+    <p class="intro">This paragraph uses internal CSS.</p>
+    <p class="external">This paragraph uses external CSS.</p>
+</body>
+</html>
+
+Sample Code - style.css:
+
+body {
+    background-color: #f2f6ff;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+.external {
+    color: green;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+Execution:
+Step 1: Keep index.html and style.css in the same folder.
+Step 2: Open index.html in a browser.
+Step 3: Observe the effect of inline, internal, and external CSS.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

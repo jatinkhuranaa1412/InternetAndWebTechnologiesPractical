@@ -1,0 +1,61 @@
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Concept Used:
+
+1) CSS Box Model: Every element is represented by content, padding, border, and margin.
+2) Margin: Creates space outside an element's border.
+3) Padding: Creates space between content and its border.
+4) Border: Forms an outline around an element.
+5) Width and Height: Set the dimensions of an element.
+6) Background: Sets the background color or image of an element.
+7) box-sizing: The border-box value includes padding and border within the specified width and height.
+
+Application: Product and service cards are used on shopping and business websites to display an item, its description, and its price in a clear layout.
+
+Implementation:
+
+Step 1: Create a file named product-card.html.
+Step 2: Add a card and apply CSS box model properties.
+Step 3: Save and open the page in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial; background: #f2f2f2; }
+        .card {
+            width: 300px;
+            height: 260px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 2px solid #555;
+            background-color: white;
+            text-align: center;
+        }
+        .card h2 { color: darkblue; }
+        .price { font-size: 22px; font-weight: bold; }
+        button { padding: 10px 18px; background: navy; color: white; border: 0; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Wireless Headphones</h2>
+        <p>Comfortable headphones with clear sound.</p>
+        <p class="price">₹1,499</p>
+        <button>View Product</button>
+    </div>
+</body>
+</html>
+
+Execution:
+Step 1: Save as product-card.html.
+Step 2: Open it in a browser.
+Step 3: Observe the card's width, height, margin, padding, border, and background.
+Step 4: Change the box-sizing value and compare the layout.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

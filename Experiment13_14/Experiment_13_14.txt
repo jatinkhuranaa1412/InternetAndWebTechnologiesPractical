@@ -1,0 +1,58 @@
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concept Used:
+
+1) required: Makes a field compulsory before form submission.
+2) type="email": Checks whether the entered value follows an email address format.
+3) pattern: Defines a regular expression that the input must match.
+4) minlength and maxlength: Set the minimum and maximum number of characters.
+5) min and max: Define the allowed numeric or date range.
+6) placeholder: Displays a short hint inside an input field.
+7) HTML5 Validation: The browser checks input values before submitting the form.
+
+Application: Form validation reduces incomplete or incorrectly formatted entries and improves the quality of student registration data.
+
+Implementation:
+
+Step 1: Create a file named validated-registration.html.
+Step 2: Add validation attributes to the form fields.
+Step 3: Save and open the file in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head><title>Validated Registration</title></head>
+<body>
+    <h1>Student Registration</h1>
+    <form>
+        <label>Full Name:
+            <input type="text" name="name" required minlength="3" maxlength="40">
+        </label><br><br>
+        <label>Email:
+            <input type="email" name="email" required>
+        </label><br><br>
+        <label>Phone:
+            <input type="tel" name="phone" pattern="[0-9]{10}" required
+                   placeholder="10 digit mobile number">
+        </label><br><br>
+        <label>Age:
+            <input type="number" name="age" min="16" max="60" required>
+        </label><br><br>
+        <label>Password:
+            <input type="password" name="password" minlength="8" maxlength="20" required>
+        </label><br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+</body>
+</html>
+
+Execution:
+Step 1: Save as validated-registration.html.
+Step 2: Open the file in a browser.
+Step 3: Submit the form empty and observe the browser validation messages.
+Step 4: Enter invalid values, then correct them and submit again.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

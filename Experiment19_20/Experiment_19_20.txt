@@ -1,0 +1,61 @@
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features.
+
+Concept Used:
+
+1) Semantic HTML: Elements such as <main>, <nav>, <section>, and <footer> give content meaningful structure.
+2) Labels: The <label> element identifies the purpose of a form control.
+3) Alternative Text: The alt attribute describes an image for users who cannot see it.
+4) Keyboard Accessibility: Links and form controls should be reachable and usable with a keyboard.
+5) Accessible Forms: Clear labels, appropriate input types, and required indicators help users complete forms.
+6) Headings: A logical heading hierarchy makes content easier to navigate.
+7) Accessibility: Accessible design makes a webpage more usable by people with different abilities and needs.
+
+Application: Accessibility features improve usability for a wider range of users, including people using screen readers or keyboard navigation.
+
+Implementation:
+
+Step 1: Create a file named accessible-portal.html.
+Step 2: Use semantic elements, labels, and meaningful alt text.
+Step 3: Save and open the file in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Accessible Student Portal</title></head>
+<body>
+    <a href="#main-content">Skip to main content</a>
+    <header><h1>Student Portal</h1></header>
+    <nav aria-label="Main navigation">
+        <a href="#profile">Profile</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main id="main-content">
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <img src="student.jpg" alt="Student standing on the university campus" width="180">
+            <p>Welcome to the student portal.</p>
+        </section>
+        <section id="contact">
+            <h2>Contact Form</h2>
+            <form>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer><p>College Student Portal</p></footer>
+</body>
+</html>
+
+Execution:
+Step 1: Save as accessible-portal.html and keep student.jpg in the same folder.
+Step 2: Open the page in a browser.
+Step 3: Use the Tab key to move through links and form controls.
+Step 4: Verify that every form field has a label and the image has meaningful alternative text.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

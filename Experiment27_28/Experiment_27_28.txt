@@ -1,0 +1,65 @@
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Concept Used:
+
+1) Flexbox: A CSS layout model used to arrange elements in a row or column.
+2) display: flex: Turns an element into a flex container.
+3) flex-direction: Defines the direction of flex items.
+4) justify-content: Controls alignment along the main axis.
+5) align-items: Controls alignment along the cross axis.
+6) gap: Sets spacing between flex items.
+7) flex-wrap: Allows items to move to the next line when space is insufficient.
+8) flex: Controls how flex items grow or shrink.
+
+Application: Flexbox is useful for responsive menus, product catalogues, navigation bars, and card layouts.
+
+Implementation:
+
+Step 1: Create a file named food-menu.html.
+Step 2: Add food cards inside a flex container.
+Step 3: Apply Flexbox properties.
+Step 4: Save and open the file in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <style>
+        body { font-family: Arial; }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .item {
+            flex: 1 1 200px;
+            padding: 20px;
+            background: #fff0d9;
+            border: 1px solid #bb8855;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Food Menu</h1>
+    <div class="menu">
+        <div class="item"><h2>Pizza</h2><p>₹250</p></div>
+        <div class="item"><h2>Burger</h2><p>₹120</p></div>
+        <div class="item"><h2>Pasta</h2><p>₹180</p></div>
+    </div>
+</body>
+</html>
+
+Execution:
+Step 1: Save as food-menu.html.
+Step 2: Open it in a browser.
+Step 3: Resize the browser window.
+Step 4: Observe how the cards wrap and adjust their available width.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

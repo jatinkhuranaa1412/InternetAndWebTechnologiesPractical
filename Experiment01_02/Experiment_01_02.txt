@@ -1,0 +1,25 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Concept Used:
+
+1) Client: A client is a device or application, such as a web browser, that requests information from a server.
+2) Server: A server receives client requests, processes them, and sends responses.
+3) HTTP: Hypertext Transfer Protocol is used for communication between a browser and a web server.
+4) Request and Response: An HTTP request asks for a resource, while the response contains a status code, headers, and requested data.
+5) Developer Tools: Browser Developer Tools help inspect network activity, requests, responses, and loading times.
+
+Application: Client–Server architecture is used by websites and web applications to exchange data. Developer Tools help identify failed requests and understand how a webpage loads.
+
+Procedure:
+
+Step 1: Open a web browser and visit any website.
+Step 2: Right-click the webpage and select Inspect, or press F12.
+Step 3: Open the Network tab.
+Step 4: Reload the webpage to record network requests.
+Step 5: Select any request and observe its URL, method, status code, request headers, and response headers.
+Step 6: Note the response status and the type of resource loaded.
+
+Observation: A browser sends HTTP requests to servers. The server returns responses with status codes such as 200 (OK), 404 (Not Found), and 500 (Internal Server Error).
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

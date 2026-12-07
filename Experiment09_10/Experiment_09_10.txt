@@ -1,0 +1,50 @@
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Concept Used:
+
+1) Image: The <img> element displays an image. The src attribute specifies its location and alt provides alternative text.
+2) Audio: The <audio> element embeds sound, and controls displays playback controls.
+3) Video: The <video> element embeds a video. The controls attribute allows users to play, pause, and adjust it.
+4) Source: The <source> element specifies media files and their formats.
+5) HTML5 Media: HTML5 supports multimedia playback without requiring external browser plugins.
+
+Application: A college event webpage can display event photographs, promotional audio, and video highlights to inform students about campus activities.
+
+Implementation:
+
+Step 1: Create a folder for the webpage and its media files.
+Step 2: Add an image named event.jpg, an audio file named announcement.mp3, and a video named highlights.mp4.
+Step 3: Create event.html and use the following code.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+</head>
+<body>
+    <h1>Annual College Fest</h1>
+    <p>Join us for activities, performances, and competitions.</p>
+    <h2>Event Image</h2>
+    <img src="event.jpg" alt="Students participating in a college event" width="400">
+    <h2>Event Announcement</h2>
+    <audio controls>
+        <source src="announcement.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+    <h2>Event Highlights</h2>
+    <video width="400" controls>
+        <source src="highlights.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</body>
+</html>
+
+Execution:
+Step 1: Keep the media files in the same folder as event.html.
+Step 2: Save and open event.html in a browser.
+Step 3: Check that the image appears and the audio and video controls work.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

@@ -1,0 +1,60 @@
+Aim: Create an HTML5 online registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Concept Used:
+
+1) Form: The <form> element collects information entered by a user.
+2) Text Field: <input type="text"> accepts short text such as a name.
+3) Password Field: <input type="password"> hides the entered characters.
+4) Radio Buttons: Allow the user to select one option from a group.
+5) Checkboxes: Allow one or more options to be selected.
+6) Dropdown: The <select> element displays a list of options.
+7) Text Area: The <textarea> element accepts longer text.
+8) Buttons: Submit and reset buttons submit or clear form entries.
+
+Application: Online registration forms are used by colleges to collect student details in a structured way.
+
+Implementation:
+
+Step 1: Create a file named registration.html.
+Step 2: Add the required form controls.
+Step 3: Save and open the file in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head><title>Student Registration</title></head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label>Name: <input type="text" name="name"></label><br><br>
+        <label>Password: <input type="password" name="password"></label><br><br>
+        <p>Gender:
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+        </p>
+        <p>Interests:
+            <label><input type="checkbox" name="interest" value="coding"> Coding</label>
+            <label><input type="checkbox" name="interest" value="sports"> Sports</label>
+        </p>
+        <label>Course:
+            <select name="course">
+                <option>Computer Science</option>
+                <option>Mechanical Engineering</option>
+                <option>Electrical Engineering</option>
+            </select>
+        </label><br><br>
+        <label>Address:<br><textarea name="address" rows="4" cols="30"></textarea></label><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
+
+Execution:
+Step 1: Save as registration.html.
+Step 2: Open it in a browser.
+Step 3: Enter sample details and test each form control and button.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

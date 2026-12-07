@@ -1,0 +1,57 @@
+Aim: Create a responsive news webpage using viewport units, relative units, breakpoints, and media queries so it works across mobile phones, tablets, and desktops.
+
+Concept Used:
+
+1) Responsive Design: A design approach that adjusts webpage layout to different screen sizes.
+2) Viewport: The visible area of a browser window or device screen.
+3) Relative Units: Units such as %, em, and rem help create flexible layouts.
+4) Viewport Units: vw and vh represent percentages of the viewport width and height.
+5) Breakpoint: A screen width at which the layout changes.
+6) Media Query: The @media rule applies CSS only when a specified condition is met.
+
+Application: Responsive design improves readability and navigation on phones, tablets, laptops, and desktop screens.
+
+Implementation:
+
+Step 1: Create a file named responsive-news.html.
+Step 2: Add the viewport meta tag.
+Step 3: Create a flexible layout and media query.
+Step 4: Save and open the page in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News</title>
+    <style>
+        body { font-family: Arial; margin: 2%; }
+        header { background: navy; color: white; padding: 2vh 2vw; }
+        .news { display: flex; gap: 20px; }
+        article { flex: 1; padding: 2%; background: #eeeeee; }
+        h1 { font-size: 2rem; }
+        @media (max-width: 700px) {
+            .news { flex-direction: column; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Daily News Portal</h1></header>
+    <main class="news">
+        <article><h2>Technology</h2><p>Latest technology updates.</p></article>
+        <article><h2>Education</h2><p>News from the education sector.</p></article>
+        <article><h2>Sports</h2><p>Recent sports updates.</p></article>
+    </main>
+</body>
+</html>
+
+Execution:
+Step 1: Save as responsive-news.html.
+Step 2: Open it in a browser.
+Step 3: Resize the browser or use Developer Tools device emulation.
+Step 4: Observe the layout change when the screen width reaches the breakpoint.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

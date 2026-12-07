@@ -1,0 +1,59 @@
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Concept Used:
+
+1) Ordered List: The <ol> element displays items in a numbered sequence.
+2) Unordered List: The <ul> element displays items with bullets.
+3) Nested List: A list placed inside another list represents subtopics or categories.
+4) Table: The <table>, <tr>, <th>, and <td> elements arrange information in rows and columns.
+5) Hyperlink: The <a> element links to another page or website.
+6) Navigation Link: Links to section IDs help users move to different parts of the same page.
+
+Application: Course information webpages present subjects, topics, schedules, and useful academic links in an organized format.
+
+Implementation:
+
+Step 1: Create a file named courses.html.
+Step 2: Add lists, a table, and navigation links.
+Step 3: Save and open the file in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSE Semester 1 Courses</title>
+</head>
+<body>
+    <h1 id="top">CSE Semester 1</h1>
+    <nav>
+        <a href="#subjects">Subjects</a> |
+        <a href="#schedule">Schedule</a>
+    </nav>
+    <h2 id="subjects">Subjects</h2>
+    <ol>
+        <li>Internet and Web Technologies
+            <ul><li>HTML</li><li>CSS</li></ul>
+        </li>
+        <li>Structural Programming Concepts</li>
+        <li>Fundamentals of Computer Science</li>
+        <li>Linear Algebra and Calculus</li>
+    </ol>
+    <h2 id="schedule">Course Table</h2>
+    <table border="1" cellpadding="8">
+        <tr><th>Subject</th><th>Area</th></tr>
+        <tr><td>Internet and Web Technologies</td><td>Web Development</td></tr>
+        <tr><td>Structural Programming Concepts</td><td>C Programming</td></tr>
+    </table>
+    <p><a href="https://www.chitkara.edu.in/">University Website</a></p>
+    <a href="#top">Back to Top</a>
+</body>
+</html>
+
+Execution:
+Step 1: Save as courses.html.
+Step 2: Open the file in a browser.
+Step 3: Test the navigation links and verify the lists and table.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

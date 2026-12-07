@@ -1,0 +1,56 @@
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Concept Used:
+
+1) Page Title: The <title> element defines the title displayed in the browser tab and search results.
+2) Meta Tags: The description and viewport meta tags provide page information and support responsive display.
+3) Favicon: A small icon shown in the browser tab, linked using <link rel="icon">.
+4) Semantic Elements: Elements such as <header>, <main>, <section>, and <footer> describe page structure.
+5) Headings: Proper heading order organizes content and improves readability.
+6) SEO: Search Engine Optimization involves making webpage content clear and understandable to search engines and users.
+
+Application: A well-structured course webpage helps students find academic information and makes the page easier for search engines to understand.
+
+Implementation:
+
+Step 1: Create a folder containing course.html and an icon file named favicon.png.
+Step 2: Add suitable metadata and page content.
+Step 3: Save and open the webpage in a browser.
+
+Sample Code:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Course information for CSE students at Chitkara University.">
+    <title>CSE Course Information | Chitkara University</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <h1>Computer Science Engineering</h1>
+        <p>Course Information - Semester 1</p>
+    </header>
+    <main>
+        <section>
+            <h2>Subjects</h2>
+            <p>Explore the subjects included in the first semester.</p>
+        </section>
+        <section>
+            <h2>Learning Outcomes</h2>
+            <p>Build a foundation in programming and computing.</p>
+        </section>
+    </main>
+    <footer><p>Chitkara University</p></footer>
+</body>
+</html>
+
+Execution:
+Step 1: Save the code as course.html.
+Step 2: Keep favicon.png in the same folder.
+Step 3: Open the webpage and verify its title, icon, metadata in the source, and content structure.
+
+--------------------------------------------------------------------
+Jatin Khurana [2610990500] (G12A)
